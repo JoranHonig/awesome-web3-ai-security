@@ -7,6 +7,7 @@
 * [slither - codex](https://github.com/crytic/slither) - [Codex bug detector](https://github.com/crytic/slither/wiki/Detector-Documentation#codex)
 * [slither-documentation](https://github.com/crytic/slither-docs-action) - Write documentation for your code in pull requests using Slither and OpenAI.
 * [VSCode Solidity AI](https://marketplace.visualstudio.com/items?itemName=tintinweb.solidity-ai) - an AI auditing assistant
+* [TxGuard](https://github.com/idioma/txguard) - Pre-sign transaction simulation, token honeypot, and EIP-712/x402 firewall for autonomous Web3 AI agent wallets (10 EVM chains + Solana; MCP, A2A, REST)
 
 ### Blogs
 * https://www.zellic.io/blog/can-gpt-audit-smart-contracts
